@@ -1,0 +1,38 @@
+Java Script haqida umumiy tushuncha
+Java Script- Web uchun yuqori darajali dasturlash tili hisoblanadi. Uning yordamida HTML va CSS ni dinamik tarzda o’zgartirish mumkin. 
+Java Scriptni frontend, backend, mobile application hattoki gaming o’yinlar uchun ham qullash mumkin. Frontend -web sahifani dinamik ko’rinishda, matnni o’zgartirish, rasm olchamlarini uzgartirish mumkin. Undan tashqari JS freymorklari yordamida web sayt jarayonini ancha tez va oson amalga oshirish uchun yordam beradi. 
+Backend-JS ga asoslangan NodeJS texnologiyasi orqali backent ya’ni server side dasturlashni amalga oshirish mumkin.
+Mobile application development-ReactNative va shunga o’xshash texnologiyalar yordamida mobil ilovalar yaratish imkonini beradi.
+Gaming development-Online o’yinlar yaratishda Java Script texnologiyalaridan foydalanish mumkin. 
+Java Script  umumiy maqsadga yo’naltirilgan scripting til bo’lib , Ecmac Script tomonidan belgilangan  spetsifikatsiyalarga javob beradi. Xulosa qilib aytganda Ecmac Script scripting til uchun reja, Java Script esa uni amalga ishorish uchun xizmat qiladi.
+1994-yilda NetSpace web brauzeri taqdim etilgan . U java Scriptni qo’llab quvvatlovchi 1-web brauzer hisoblanadi. 
+1995-yilda Internet explore ishlab chiqiladi. 
+1996-yilda Opera brauzeri ishga tushiriladi. 
+1997-yilda Ecmac Script taqdim etiladi keying yil esa uni versiyasi chiqadi. Shu bilan birga Mozilla brauzeri ham ishlab chiqiladi. 
+2000-2008-yillarda Ecmas scriptdan top veersiyasi ishlab chiqiladi lekin muzokaralar natijasi u qo’llab quvvatlanmaydi. Lekin shu vaqtni o’ziga FireFox, Apple Safari, Chrome brauzerlari ishlab chiqiladi va HTML5  versiyasi ham ishlab chiqiladi. 
+2009-yilda NodeJS ishlab chiqiladi va endi Ecmac Scriptni brauzerdan tashqarida ham ishlatish imkoniyati paydo bo’ladi. Massivlar uchun metodlar qo’shiladi. 
+2013-yilda React JS ishalb chiqildi. Endi uning yordamida operatsion tizimlarga ham dastur yaratish imkoniyati paydo bo’ldi.
+
+Developer Console-Java Script kodini tezda ishga tushirish uchun foydalaniladi. 
+Java Script-asosan 2 xil ko’rinishda ulanadi.
+<script> tagi orasida kerakli Java Script kodlari yozib ketiladi va web sahifa ochilganda ishga tushadi. 
+<script> tagining src attribute yordamida tashqi JS fayl ulanadi. 
+alert sahifa yangilangan ekranga chiqadigan ma’lumotni chiqarib beradi. 
+Qiymatlar-eng kichik ko’rinishdagi ma’lumot yoki ma’lumot bo’lagi. 
+O’zgaruvchilar (variables)- o’zgaruvchilarni qutiga o’xshatishimiz mumkin. Uning ichiga narsalarni solib, qutiga nom berib quyishimiz mumkin bo’ladi. Keyinchalik esa shu nom bilan bemalol izlab topishimiz mumkin . 
+let ism = “ezoza”
+console.log(ism); ---- Shu ko’rinishda yozilsa brauzerning console qismida natija chiqadi, lkn uni teskari tartibda qilinsa unda Reference degan xatolikni chiqarib beradi. 
+O’zgaruvchilarga nom berish-o’zgaruvchilarga nom berayotganda, u o’zida qanday ma’lumot saqlashini hisobga olib , berilgan nom saqlayotgan ma’lumotni ifoda etib turishi kerak.Unda 1-chidan keyin kelaadigan so’z bosh harf bn yozilishi kerak. (camelCase) shunaqa ko’rinishda
+ASOSIY QOIDALAR!
+O’zgaruvchi nomida bo’sh nom ya’ni (scape ) bo’lishi mumkin emas. 
+O’zgaruvchi nomi harf, pastgi chiziqcha(_) yoki $(dollar) belgisi bilan boshlanishi shart. 
+Ma’lum bir zaxiralangan nomlarni o’zgaruvchiga berish ta’qiqlanadi.
+O’zgaruvchilar katta-kichik (case-sansitive) harflarni turli xil deb qabul qiladi. 
+PascalCase-Har bir so‘z bosh harf bilan boshlanadi. Odatda class nomlari va constructorlar uchun ishlatiladi.
+class UserAccount { }
+function MyFunction() { }
+Snace_case- So‘zlar kichik harflar bilan, ular orasida pastki chiziq _.Python va ba’zi boshqa tillarda keng qo‘llaniladi.
+let first_name = "Eʼzoza";
+Kebab-case-So’zlar kichik harflar bilan, ular orasida (-) Css class nomlari va fayl nomlarida keng tarqalagan.
+.main-container { }
+.text-center { }
